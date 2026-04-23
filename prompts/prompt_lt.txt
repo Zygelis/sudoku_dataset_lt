@@ -1,0 +1,1 @@
+Išspręsk šį Sudoku. Grąžink tik išspręstą tinklelį kaip vieną 81 simbolio eilutę su skaitmenimis 1–9, be tarpų.
