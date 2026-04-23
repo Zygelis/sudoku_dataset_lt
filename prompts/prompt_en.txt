@@ -1,0 +1,1 @@
+Solve this Sudoku. Return only the solved grid as a single 81-character string, using digits 1-9 and no spaces.
